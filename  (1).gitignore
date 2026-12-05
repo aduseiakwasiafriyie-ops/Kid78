@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Dependencies and build output
+node_modules/
+dist/
+.vercel/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Secrets and exports (never upload these)
+.env
+.env.*
+*.pem
+serviceAccountKey*.json
+attendance-export*.csv
